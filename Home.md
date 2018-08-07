@@ -32,5 +32,25 @@ _Inputs:_ `xml_file` - XML file, `journal_id_categorized_fname` (journal ID list
 _Outputs:_ 5 files as named above with the articles from the journals specified in `journal_id_categorized_fname`.
 _**Caveats:**_ The file that is output does not have proper XML structure. It needs to be adjusted by taking the `<PubmedArticleSet>` tag and placing it at the beginning and end of file. Everything else can remain the same.
 
+#### w2v_dim_reducer.py
+
+This file just deletes the last _x_ dimensions of a given word2vec model. However, **don't use it** since this is not how w2v works and your model won't work properly.
+
+#### pos_neg_language_model_analyzer.py
+
+This file calculates the cosine similarity between the positive and negative vocabularies of a given file. 
+
+_Inputs:_ `xml_file` - XML file, 
+_Outputs:_ None, prints cosine similarity value. 
+_**Caveats:**_ None
+
+#### tsne_doc2vec.py
+
+(Currently broken) This file takes an input xml file and trains a doc2vec model on it. It then saves it as a document and converts the d2v model to a tensor to be uploaded and visualized in [https://projector.tensorflow.org/](https://projector.tensorflow.org/). 
+
+_Inputs:_ `xml_file` - XML file
+_Outputs:_ saved doc2vec model with naming convention `xml_file`_doc2vec_50dim.w2v. With same naming convention, two files for metadata and tensors. 
+_**Caveats:**_ Broken...
+
 
 
