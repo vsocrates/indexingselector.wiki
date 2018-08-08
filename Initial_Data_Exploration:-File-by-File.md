@@ -1,4 +1,4 @@
-# Data Wrangling: In Depth By File
+# Initial Data Exploration: In Depth By File
 
 Description of all the files in the `Initial_Data_Exploration` folder.
 
