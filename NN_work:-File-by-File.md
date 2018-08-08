@@ -46,7 +46,7 @@ This is a simple LSTM. It takes the word embeddings from the input data file and
 
 _This hasn't been thoroughly tested since new parameters have been added due to poor performance._ All inputs and outputs are specified in `network_runner.py`
 
-## Important Utils for NN classes above
+## Important Utilities for NN classes above
 
 ### globals.py
 
@@ -64,6 +64,16 @@ This file contains the vocabulary processor that is used to generate the vocabul
 
 These are simply all the extra stateful metrics we want to keep track of in our NN models. They include the confusion matrix values, Precision, Recall, and F1Score.   
 
+### conditional_decorator.py  
 
+This file was primarily used because we wanted to conduct a timing analysis using the `profile` module, but only depending on the `network_runner.py` settings. Thus, we needed a conditional decorator class.  
 
+## Other NN classes
 
+### indexCNNGridSearch.py  
+
+This file was meant to make grid searching of hyperparameters easier for CNNs. _This file does not work and would require significant changes to the data format to work properly._ More details at the top of file.   
+
+### KerasBatchClassifier.py  
+
+Utility file to allow for grid searching, if it ends up being figured out.
