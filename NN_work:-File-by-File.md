@@ -24,6 +24,25 @@ _**Caveats:**_ None
 
 ### indexCNN.py
 
-This is the CNN implemented from [Kim](https://arxiv.org/pdf/1408.5882.pdf), taking primarily from [here](https://github.com/alexander-rakhlin/CNN-for-Sentence-Classification-in-Keras/blob/master/README.md). It only includes the abstract text (without title or any auxiliary information from MEDLINE). 
+This is the CNN inspired by [Kim](https://arxiv.org/pdf/1408.5882.pdf), taking primarily from [here](https://github.com/alexander-rakhlin/CNN-for-Sentence-Classification-in-Keras/blob/master/README.md), but with significant modifications. It only includes the abstract text (without title or any auxiliary information from MEDLINE).    
+
+All inputs and outputs are specified in `network_runner.py`   
+
+### indexCNNAux.py
+
+This is the CNN implemented from [Kim](https://arxiv.org/pdf/1408.5882.pdf), taking primarily from [here](https://github.com/alexander-rakhlin/CNN-for-Sentence-Classification-in-Keras/blob/master/README.md). It includes a number of auxiliary pieces of information, all concatenated at the end before the dense layers. These are: the abstract text, journal title, article title, affiliation title, and keywords. They work to varying degrees. 
 
 All inputs and outputs are specified in `network_runner.py`
+
+### indexLSTM.py
+
+This is a simple LSTM. It takes the word embeddings from the input data file and just passes them through an LSTM into a single Dense layer to classify. It only includes the abstract text (without title or any auxiliary information from MEDLINE).
+
+_This hasn't been thoroughly tested since new parameters have been added due to poor performance._ All inputs and outputs are specified in `network_runner.py`
+
+### indexLSTMAux.py
+
+This is a simple LSTM. It takes the word embeddings from the input data file and just passes them through an LSTM into a single Dense layer to classify. It includes a number of auxiliary pieces of information, all concatenated at the end before the dense layers. These are: the abstract text, journal title, article title, affiliation title, and keywords. They work to varying degrees. 
+
+_This hasn't been thoroughly tested since new parameters have been added due to poor performance._ All inputs and outputs are specified in `network_runner.py`
+
