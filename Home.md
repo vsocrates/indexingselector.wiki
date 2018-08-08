@@ -14,7 +14,7 @@ This repo was developed to train and test models to determine selectively indexe
 
 Now we'll go in-depth into the important files that you need to continue training, testing, and refining models. Click below for each of the folders: 
 
-_[Initial_Data_Exploration](https://github.com/vsocrates/indexingselector/wiki/Data_Wrangling-File-by-File)_  
+_[Initial_Data_Exploration](https://github.com/vsocrates/indexingselector/wiki/Initial_Data_Exploration:-File-by-File)_  
 _[Data_Wrangling](https://github.com/vsocrates/indexingselector/wiki/Data_Wrangling-File-by-File)_  
-_[NN_work](https://github.com/vsocrates/indexingselector/wiki/Data_Wrangling-File-by-File)_  
+_[NN_work](https://github.com/vsocrates/indexingselector/wiki/NN_work:-File-by-File)_  
 
