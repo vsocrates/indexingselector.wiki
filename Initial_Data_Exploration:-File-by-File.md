@@ -12,7 +12,7 @@ All inputs, outputs, and caveats will be described in the notebook.
 
 This file counts all the journals.
 
-_Inputs:_ `xml_file` - XML file   
+_Inputs:_ `xml_file` - XML file     
 _Outputs:_ None, prints the number of journals   
 _**Caveats:**_ None   
 
@@ -32,6 +32,6 @@ This file is **incomplete** since we used Jim's version for the `journal_posneg_
 
 This file pulls "title", "medlineTA", "nlmID", "indexingStatus", "indexingTreatment", "indexingDateYear", "indexingDateMonth", "indexingDateDay" (not used anywhere)
 
-_Inputs:_ `xml_file` - XML file   
-_Outputs:_ `journalIDs.csv` output file with the above info
-_**Caveats:**_ None   
+_Inputs:_ `xml_file` - XML file     
+_Outputs:_ `journalIDs.csv` output file with the above info   
+_**Caveats:**_ None     
