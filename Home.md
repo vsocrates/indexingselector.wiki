@@ -1,6 +1,8 @@
 # Welcome to the indexingselector wiki!
 
-Here, we will teach you how to use all of the various scripts and files in the repo. First, an overview.
+## Overview
+
+This repo was developed to train and test models to determine selectively indexed articles for integration into MEDLINE. We use data from past articles that have been determined to be in MEDLINE or not. These data files are **not** included in the repo.  
 
 ## Installation for Development
 
@@ -14,9 +16,9 @@ pip install -r requirements.txt
 python network_runner.py [whole bunch of params, see program_tags.txt] 
 ~~~~~
 
-## Overview
+## File Descriptions
 
-This repo was developed to train and test models to determine selectively indexed articles for integration into MEDLINE. We use data from past articles that have been determined to be in MEDLINE or not. These data files are **not** included in the repo. Below is a list of the directories, and their main functions. 
+Below is a list of the directories, and their main functions. 
 
 * _Initial_Data_Exploration_ - initial explorations, some visualizations and tables, and SVM and other classifiers
 * _Data_Wrangling_ - various data manipulation scripts
