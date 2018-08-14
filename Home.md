@@ -2,6 +2,18 @@
 
 Here, we will teach you how to use all of the various scripts and files in the repo. First, an overview.
 
+## Installation for Development
+
+Example below assumes you have python 3.5 and pip. May work for other versions of python 3. 
+
+~~~~ 
+git clone https://github.com/vsocrates/indexingselector.git
+cd indexingselector
+pip install -r requirements.txt
+
+python network_runner.py [whole bunch of params, see program_tags.txt] 
+~~~~~
+
 ## Overview
 
 This repo was developed to train and test models to determine selectively indexed articles for integration into MEDLINE. We use data from past articles that have been determined to be in MEDLINE or not. These data files are **not** included in the repo. Below is a list of the directories, and their main functions. 
